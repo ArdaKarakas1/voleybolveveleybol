@@ -32,6 +32,13 @@
   to = "/testler/"
   status = 301
 
+# Oyunun gizlilik sayfasının eski adresi. Oyunun deneme sürümü bu adresi açıyor, kuralı kaldırma.
+[[redirects]]
+  from = "/set-menajeri/gizlilik"
+  to = "/oyun/gizlilik/"
+  status = 301
+  force = true
+
 # ---------- Güvenlik ve önbellek başlıkları ----------
 [[headers]]
   for = "/*"
